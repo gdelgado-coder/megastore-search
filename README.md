@@ -31,7 +31,7 @@ baseadas em conexões semânticas (mesma marca, categoria, etc.). 🔍
 🔧 Execução local (sem Docker)
 
 1. Clone o repositório:
-   git clone https://github.com/seuusuario/megastore-search.git
+   git clone https://github.com/gdelgado-coder/megastore-search.git
    cd megastore-search
 2. Compile o projeto em modo release: cargo build --release
 3. Execute o sistema de busca: cargo run --release 🚀
