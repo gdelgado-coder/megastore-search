@@ -1,0 +1,9 @@
+services:
+  megastore_search:
+    build: .
+    container_name: megastore_search
+    restart: unless-stopped
+    ports:
+      - "5000:5000"
+    volumes:
+      - ./data:/app/data
